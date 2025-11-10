@@ -28,7 +28,7 @@ console.log('Fuera del bloque:', x, y, z);
 
 console.log(a); // ✅ undefined (hoisting: se declara pero no se inicializa)
 var a = 5;
-//let y const no tiene hoisting
+
 
 try {
   console.log(b); // ❌ ReferenceError (TDZ)
